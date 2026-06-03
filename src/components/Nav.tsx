@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { THEMES, type ThemeId } from "../data/themes";
 
 const LINKS = [
   { label: "services", href: "#services" },
@@ -7,7 +8,55 @@ const LINKS = [
   { label: "process", href: "#process" },
 ];
 
-export function Nav() {
+type NavProps = {
+  theme: ThemeId;
+  onThemeChange: (theme: ThemeId) => void;
+};
+
+function ThemeSwitch({
+  theme,
+  onThemeChange,
+  compact = false,
+}: NavProps & { compact?: boolean }) {
+  return (
+    <div
+      className={[
+        "flex items-center border border-forest-900/15 bg-cream/60",
+        compact ? "self-start" : "",
+      ].join(" ")}
+      aria-label="Site theme"
+    >
+      {THEMES.map((item) => (
+        <button
+          key={item.id}
+          type="button"
+          onClick={() => onThemeChange(item.id)}
+          aria-pressed={theme === item.id}
+          aria-label={`${item.label} style`}
+          className={[
+            "inline-flex min-h-10 items-center gap-2 border-l border-forest-900/10 px-3 text-xs lowercase transition-colors first:border-l-0",
+            theme === item.id
+              ? "bg-forest-900 text-cream"
+              : "text-forest-900 hover:bg-forest-900/5",
+          ].join(" ")}
+        >
+          <span className="flex -space-x-1" aria-hidden>
+            {item.swatches.map((color) => (
+              <span
+                key={color}
+                className="h-3 w-3 rounded-full border border-cream/70"
+                style={{ backgroundColor: color }}
+              />
+            ))}
+          </span>
+          <span>{item.label}</span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export function Nav({ theme, onThemeChange }: NavProps) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -35,7 +84,7 @@ export function Nav() {
           kb<span className="text-clay">.</span>
         </a>
 
-        <nav className="hidden md:flex items-center gap-9">
+        <nav className="hidden md:flex items-center gap-7">
           {LINKS.map((l) => (
             <a
               key={l.href}
@@ -45,6 +94,7 @@ export function Nav() {
               {l.label}
             </a>
           ))}
+          <ThemeSwitch theme={theme} onThemeChange={onThemeChange} />
           <a
             href="#contact"
             className="inline-flex min-h-10 items-center justify-center bg-forest-900 px-4 text-sm lowercase text-cream transition-colors hover:bg-forest-700"
@@ -75,6 +125,11 @@ export function Nav() {
                 {l.label}
               </a>
             ))}
+            <ThemeSwitch
+              theme={theme}
+              onThemeChange={onThemeChange}
+              compact
+            />
             <a
               href="#contact"
               onClick={() => setOpen(false)}

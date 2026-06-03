@@ -6,6 +6,58 @@
 @tailwind components;
 @tailwind utilities;
 
+:root,
+.theme-garden {
+  --forest: 26 46 35;
+  --forest-50: 230 235 232;
+  --forest-100: 199 210 203;
+  --forest-400: 79 108 94;
+  --forest-700: 38 64 47;
+  --forest-800: 31 53 40;
+  --forest-900: 26 46 35;
+  --forest-950: 16 29 22;
+  --cream: 236 230 216;
+  --cream-50: 244 240 230;
+  --cream-200: 221 212 191;
+  --clay: 184 137 111;
+  --clay-dark: 155 111 86;
+  --clay-light: 206 163 140;
+}
+
+.theme-coast {
+  --forest: 23 58 69;
+  --forest-50: 232 239 236;
+  --forest-100: 198 216 209;
+  --forest-400: 94 133 132;
+  --forest-700: 34 84 96;
+  --forest-800: 28 69 81;
+  --forest-900: 23 58 69;
+  --forest-950: 13 35 43;
+  --cream: 243 246 241;
+  --cream-50: 249 250 247;
+  --cream-200: 219 226 215;
+  --clay: 138 168 151;
+  --clay-dark: 91 128 124;
+  --clay-light: 214 198 146;
+}
+
+.theme-estate {
+  --forest: 23 25 23;
+  --forest-50: 234 230 220;
+  --forest-100: 205 198 183;
+  --forest-400: 103 94 79;
+  --forest-700: 51 47 40;
+  --forest-800: 35 33 29;
+  --forest-900: 23 25 23;
+  --forest-950: 10 11 10;
+  --cream: 239 231 215;
+  --cream-50: 247 242 233;
+  --cream-200: 220 205 180;
+  --clay: 189 139 74;
+  --clay-dark: 145 99 49;
+  --clay-light: 221 185 118;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -13,8 +65,8 @@ html {
 body {
   margin: 0;
   font-family: "Inter Tight Variable", "Inter Tight", "Helvetica Neue", sans-serif;
-  background-color: #ece6d8;
-  color: #1a2e23;
+  background-color: rgb(var(--cream));
+  color: rgb(var(--forest-900));
   letter-spacing: 0;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -24,6 +76,12 @@ body {
 
 #root {
   min-height: 100vh;
+}
+
+.theme-shell {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-duration: 260ms;
+  transition-timing-function: ease;
 }
 
 .grid > * {
@@ -45,8 +103,8 @@ body {
 }
 
 ::selection {
-  background-color: #1a2e23;
-  color: #ece6d8;
+  background-color: rgb(var(--forest-900));
+  color: rgb(var(--cream));
 }
 
 /* subtle grain overlay for hero + dark bands */
