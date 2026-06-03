@@ -15,7 +15,7 @@ body {
   font-family: "Inter Tight Variable", "Inter Tight", "Helvetica Neue", sans-serif;
   background-color: #ece6d8;
   color: #1a2e23;
-  letter-spacing: -0.01em;
+  letter-spacing: 0;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -26,13 +26,17 @@ body {
   min-height: 100vh;
 }
 
-/* Fraunces optical sizing — pull the soft, warm, slightly-bookish cut */
+.grid > * {
+  min-width: 0;
+}
+
+/* Fraunces optical sizing - pull the soft, warm, slightly-bookish cut */
 .font-serif,
 .font-display {
   font-family: "Fraunces Variable", "Fraunces", Georgia, serif;
   font-optical-sizing: auto;
   font-variation-settings: "opsz" 144, "SOFT" 80, "WONK" 0;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
 }
 
 .font-serif-italic {

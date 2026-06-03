@@ -1,6 +1,6 @@
 import { Nav } from "./components/Nav";
 import { Hero } from "./components/Hero";
-import { Reviews } from "./components/Reviews";
+import { Services } from "./components/Services";
 import { Gallery } from "./components/Gallery";
 import { About } from "./components/About";
 import { Process } from "./components/Process";
@@ -13,7 +13,7 @@ function App() {
       <Nav />
       <main>
         <Hero />
-        <Reviews />
+        <Services />
         <Gallery />
         <About />
         <Process />

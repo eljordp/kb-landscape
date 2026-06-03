@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        // editorial trio — keep these three only
+        // Editorial trio.
         forest: {
           DEFAULT: "#1a2e23",
           50: "#e6ebe8",
@@ -32,17 +32,11 @@ export default {
         sans: ['"Inter Tight Variable"', '"Inter Tight"', "Inter", "Helvetica", "sans-serif"],
       },
       letterSpacing: {
-        tightest: "-0.03em",
-        tighter: "-0.02em",
-        tight: "-0.01em",
-        body: "-0.01em",
+        tightest: "0em",
+        tighter: "0em",
+        tight: "0em",
+        body: "0em",
         widest: "0.25em",
-      },
-      fontSize: {
-        // editorial sizes used for display headings
-        "display-sm": ["clamp(2.25rem, 6vw, 4rem)", { lineHeight: "0.95" }],
-        "display": ["clamp(3rem, 9vw, 8rem)", { lineHeight: "0.94" }],
-        "display-lg": ["clamp(4rem, 12vw, 11rem)", { lineHeight: "0.92" }],
       },
     },
   },

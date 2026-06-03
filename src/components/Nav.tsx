@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 
 const LINKS = [
+  { label: "services", href: "#services" },
   { label: "work", href: "#gallery" },
   { label: "about", href: "#about" },
   { label: "process", href: "#process" },
-  { label: "contact", href: "#contact" },
 ];
 
 export function Nav() {
@@ -21,39 +21,40 @@ export function Nav() {
   return (
     <header
       className={[
-        "fixed top-0 inset-x-0 z-50 transition-all duration-700",
+        "fixed top-0 inset-x-0 z-50 transition-all duration-500",
         scrolled
-          ? "bg-cream/95 backdrop-blur-md border-b border-forest-900/15 py-5"
-          : "bg-transparent py-7",
+          ? "bg-cream/95 backdrop-blur-md border-b border-forest-900/15 py-4"
+          : "bg-cream/88 backdrop-blur-md border-b border-forest-900/10 py-4",
       ].join(" ")}
     >
-      <div
-        className={[
-          "mx-auto w-full max-w-[1700px] px-6 md:px-12 lg:px-16 flex items-center justify-between",
-          scrolled ? "text-forest-900" : "text-cream",
-        ].join(" ")}
-      >
+      <div className="mx-auto w-full max-w-[1700px] px-6 md:px-12 lg:px-16 flex items-center justify-between text-forest-900">
         <a
           href="#top"
-          className="font-serif text-2xl md:text-[28px] leading-none tracking-tighter lowercase"
+          className="font-serif text-2xl md:text-[28px] leading-none lowercase"
         >
           kb<span className="text-clay">.</span>
         </a>
 
-        <nav className="hidden md:flex items-center gap-12">
+        <nav className="hidden md:flex items-center gap-9">
           {LINKS.map((l) => (
             <a
               key={l.href}
               href={l.href}
-              className="text-[13px] tracking-tight lowercase under-grow"
+              className="text-sm lowercase under-grow"
             >
               {l.label}
             </a>
           ))}
+          <a
+            href="#contact"
+            className="inline-flex min-h-10 items-center justify-center bg-forest-900 px-4 text-sm lowercase text-cream transition-colors hover:bg-forest-700"
+          >
+            contact
+          </a>
         </nav>
 
         <button
-          className="md:hidden text-[13px] lowercase tracking-tight"
+          className="md:hidden text-sm lowercase"
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
         >
@@ -69,11 +70,18 @@ export function Nav() {
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="font-serif text-3xl lowercase tracking-tighter"
+                className="font-serif text-3xl lowercase"
               >
                 {l.label}
               </a>
             ))}
+            <a
+              href="#contact"
+              onClick={() => setOpen(false)}
+              className="font-serif text-3xl lowercase"
+            >
+              contact
+            </a>
           </div>
         </div>
       )}
