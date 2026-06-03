@@ -4,37 +4,45 @@ export default {
   theme: {
     extend: {
       colors: {
+        // editorial trio — keep these three only
         forest: {
-          DEFAULT: "#2d4a3e",
-          50: "#e8efeb",
-          100: "#c5d4cc",
-          200: "#9eb6ab",
-          300: "#789989",
-          400: "#5a8071",
-          500: "#3f6759",
-          600: "#345648",
-          700: "#2d4a3e",
-          800: "#1f352c",
-          900: "#13201a",
+          DEFAULT: "#1a2e23",
+          50: "#e6ebe8",
+          100: "#c7d2cb",
+          400: "#4f6c5e",
+          700: "#26402f",
+          800: "#1f3528",
+          900: "#1a2e23",
+          950: "#101d16",
         },
         cream: {
-          DEFAULT: "#f5f1e8",
-          50: "#fbfaf5",
-          100: "#f5f1e8",
-          200: "#ece5d2",
+          DEFAULT: "#ece6d8",
+          50: "#f4f0e6",
+          100: "#ece6d8",
+          200: "#ddd4bf",
         },
-        gold: {
-          DEFAULT: "#a8915f",
-          dark: "#8a7548",
-          light: "#c7b384",
+        clay: {
+          DEFAULT: "#b8896f",
+          dark: "#9b6f56",
+          light: "#cea38c",
         },
       },
       fontFamily: {
-        serif: ['"Cormorant Garamond"', "Georgia", "serif"],
-        sans: ['Inter', '"Helvetica Neue"', 'sans-serif'],
+        serif: ['"Fraunces Variable"', "Fraunces", "Georgia", "serif"],
+        sans: ['"Inter Tight Variable"', '"Inter Tight"', "Inter", "Helvetica", "sans-serif"],
       },
       letterSpacing: {
+        tightest: "-0.03em",
+        tighter: "-0.02em",
+        tight: "-0.01em",
+        body: "-0.01em",
         widest: "0.25em",
+      },
+      fontSize: {
+        // editorial sizes used for display headings
+        "display-sm": ["clamp(2.25rem, 6vw, 4rem)", { lineHeight: "0.95" }],
+        "display": ["clamp(3rem, 9vw, 8rem)", { lineHeight: "0.94" }],
+        "display-lg": ["clamp(4rem, 12vw, 11rem)", { lineHeight: "0.92" }],
       },
     },
   },

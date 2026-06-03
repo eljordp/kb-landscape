@@ -1,88 +1,69 @@
 import { motion } from "framer-motion";
-import { HERO_IMG, SITE } from "../data/content";
+import { HERO_IMG } from "../data/content";
 
 export function Hero() {
   return (
     <section
       id="top"
-      className="relative w-full min-h-[100vh] overflow-hidden bg-forest-900"
+      className="relative w-full bg-cream text-forest-900 overflow-hidden"
     >
-      {/* background image */}
-      <div className="absolute inset-0">
-        <img
-          src={HERO_IMG}
-          alt="Tropical arboretum garden"
-          className="w-full h-full object-cover"
-          loading="eager"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-forest-900/55 via-forest-900/45 to-forest-900/85" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_30%,_rgba(19,32,26,0.55)_100%)]" />
-      </div>
+      {/* mobile: photo first, copy below. desktop: split 40/60 */}
+      <div className="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+        {/* LEFT — copy panel */}
+        <div className="relative lg:col-span-5 order-2 lg:order-1 flex flex-col justify-between px-6 md:px-12 lg:px-16 pt-32 lg:pt-44 pb-16 lg:pb-20">
+          {/* top label row */}
+          <div className="flex items-start gap-4 mb-12 lg:mb-0">
+            <span className="text-[10px] tracking-[0.32em] lowercase text-forest-900/70">
+              est. practice — twenty-plus years
+            </span>
+          </div>
 
-      {/* content */}
-      <div className="relative z-10 min-h-[100vh] flex flex-col">
-        <div className="flex-1 flex items-center">
-          <div className="mx-auto w-full max-w-[1600px] px-6 md:px-16 pt-40 pb-16">
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-              className="max-w-4xl"
-            >
-              <div className="flex items-center gap-4 mb-8">
-                <span className="h-px w-12 bg-gold" />
-                <span className="text-cream/90 text-[11px] uppercase tracking-[0.35em]">
-                  Hawai‘i  ·  California  ·  Eastern NC
-                </span>
-              </div>
+          {/* center stack */}
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1.3, ease: [0.16, 1, 0.3, 1] }}
+            className="lg:my-auto lg:py-20"
+          >
+            <h1 className="font-serif font-light tracking-tightest lowercase text-[clamp(2.75rem,7.5vw,6.5rem)] leading-[0.94] text-forest-900">
+              landscape<br />
+              design,<br />
+              <span className="italic font-normal">fine</span> gardening.
+            </h1>
 
-              <h1 className="font-serif font-light text-cream text-[clamp(2.75rem,8vw,7.5rem)] leading-[0.95] tracking-tight">
-                {SITE.name.split("&").map((part, i) => (
-                  <span key={i} className="block">
-                    {part.trim()}
-                    {i === 0 && <span className="italic text-gold-light"> &</span>}
-                  </span>
-                ))}
-              </h1>
+            <p className="mt-12 max-w-md text-forest-900/75 text-[15px] md:text-base leading-[1.65] tracking-tight">
+              A family practice led by Kelly Brooks. Designed, built, and
+              maintained across the Hawaiian Islands, the California coast,
+              and Eastern North Carolina.
+            </p>
+          </motion.div>
 
-              <p className="mt-10 text-cream/85 text-lg md:text-xl max-w-2xl font-light leading-relaxed">
-                {SITE.tagline}. Design, build, and fine gardening
-                for properties that earn their setting.
-              </p>
-
-              <div className="mt-12 flex flex-wrap gap-5">
-                <a
-                  href="#gallery"
-                  className="px-8 py-4 bg-cream text-forest-900 text-[12px] uppercase tracking-widest hover:bg-gold-light transition-colors"
-                >
-                  View the Work
-                </a>
-                <a
-                  href="#contact"
-                  className="px-8 py-4 border border-cream/60 text-cream text-[12px] uppercase tracking-widest hover:bg-cream/10 transition-colors"
-                >
-                  Start a Consultation
-                </a>
-              </div>
-            </motion.div>
+          {/* bottom rail — replaces hero buttons */}
+          <div className="mt-16 lg:mt-0 flex flex-col gap-5">
+            <div className="hairline bg-forest-900" />
+            <div className="flex flex-wrap justify-between items-baseline gap-x-10 gap-y-3 text-[11px] tracking-[0.28em] lowercase text-forest-900/70">
+              <span>kelly brooks</span>
+              <span>hawai‘i · california · e. nc</span>
+              <span className="hidden md:inline">design / build / maintain</span>
+            </div>
           </div>
         </div>
 
-        {/* bottom strip */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1.5, delay: 0.6 }}
-          className="border-t border-cream/15"
-        >
-          <div className="mx-auto w-full max-w-[1600px] px-6 md:px-16 py-6 flex flex-wrap items-center justify-between gap-6 text-cream/80 text-[11px] uppercase tracking-[0.3em]">
-            <span>Est. Practice — 20 yrs +</span>
-            <span className="hidden md:block">
-              Lead Designer · Kelly Brooks
-            </span>
-            <span>Design  ·  Build  ·  Maintain</span>
+        {/* RIGHT — full-bleed photo */}
+        <div className="relative lg:col-span-7 order-1 lg:order-2 min-h-[55vh] lg:min-h-screen">
+          <img
+            src={HERO_IMG}
+            alt="Arboretum garden, Hawai‘i"
+            className="absolute inset-0 w-full h-full object-cover"
+            loading="eager"
+          />
+          {/* subtle bottom-corner caption */}
+          <div className="absolute bottom-6 right-6 md:bottom-8 md:right-10 z-10 text-cream/90 text-[10px] tracking-[0.3em] lowercase mix-blend-difference">
+            arboretum garden / 2023
           </div>
-        </motion.div>
+          {/* vertical edge accent — leftmost edge of photo on desktop */}
+          <div className="hidden lg:block absolute top-44 -left-px h-44 w-px bg-forest-900/30" />
+        </div>
       </div>
     </section>
   );
