@@ -94,9 +94,9 @@ export function Gallery() {
       <div className="mx-auto w-full max-w-[1500px] px-6 md:px-12 lg:px-16 my-28 md:my-44">
         <div className="border-t border-cream/15 pt-16 md:pt-20">
           <p className="font-serif italic font-light text-3xl md:text-5xl leading-tight text-cream/90 max-w-4xl">
-            The through-line is not a style. It is site-specific planting,
-            water-conscious planning, and enough maintenance discipline for the
-            landscape to keep improving after installation.
+            The constant is not a style. It is planting that belongs to the
+            site, careful water planning, and enough maintenance discipline for
+            the landscape to keep improving after installation.
           </p>
         </div>
       </div>

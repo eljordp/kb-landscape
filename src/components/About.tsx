@@ -24,7 +24,7 @@ export function About() {
                 </div>
                 <div className="h-px w-16 bg-forest-900/40" />
                 <div className="text-xs tracking-normal lowercase text-forest-900/60">
-                  twenty-plus years<br />
+                  over twenty years<br />
                   <span className="text-forest-900/40">est. practice</span>
                 </div>
               </div>
@@ -74,7 +74,7 @@ export function About() {
                   transition={{ duration: 0.9 }}
                   className="font-serif font-light text-2xl md:text-3xl leading-snug text-forest-900 max-w-prose"
                 >
-                  A family practice - designing, building, and gardening
+                  A family practice designing, building, and gardening
                   landscapes that look like they belong to the ground they sit on.
                 </motion.p>
 

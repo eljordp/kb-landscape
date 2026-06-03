@@ -4,7 +4,7 @@
 export const SITE = {
   name: "KB Landscape Design & Fine Gardening",
   short: "kb landscape",
-  tagline: "Twenty-plus years of landscape design experience",
+  tagline: "More than twenty years of landscape design experience",
   location: "Hawaii / California / Eastern NC",
   emails: ["kbgardeners@gmail.com"],
   instagramHandle: "@kbgardeners",
@@ -41,17 +41,17 @@ export const SERVICES = [
   {
     title: "Landscape design",
     body:
-      "Site walks, measured base plans, AutoCAD drawings, hand-sketch overlays, plant palettes, reference imagery, and optional 3D fly-throughs.",
+      "Site walks, measured base plans, AutoCAD drawings, hand sketches, plant palettes, reference imagery, and optional 3D views.",
   },
   {
     title: "Build management",
     body:
-      "Line-item scope, pre-demolition site protection, regular quality-control visits, contractor coordination, and final punch-list closeout.",
+      "Clear scope, site protection before demolition, regular quality checks, contractor coordination, and final punch list closeout.",
   },
   {
     title: "Fine gardening",
     body:
-      "Weekly care, ornamental pruning, seasonal detailing, light renovations, irrigation repair, low-voltage lighting, and tree monitoring.",
+      "Weekly care, ornamental pruning, seasonal detailing, light renovations, irrigation repair, low voltage lighting, and tree monitoring.",
   },
 ];
 
@@ -182,8 +182,8 @@ export const GALLERY: GalleryItem[] = [
 export const ABOUT = {
   founderImg: `${IMG}/kelly-brooks.jpg`,
   paragraphs: [
-    "Kelly Brooks started in the field with irrigation, landscape construction, and hands-on site work before earning a Bachelor's in Environmental Science and moving into designer and manager roles at high-end landscape architecture firms in Laguna Beach and Dana Point.",
-    "The practice now covers design and build for residential and commercial landscapes: flora, turf, irrigation, low-voltage lighting, fire pits, water features, pools, and outdoor kitchens. After installation, KB Fine Gardening maintains the property so the design matures with intention instead of drifting season by season.",
+    "Kelly Brooks started in the field with irrigation, landscape construction, and site work before earning a Bachelor's in Environmental Science and moving into designer and manager roles at high end landscape architecture firms in Laguna Beach and Dana Point.",
+    "The practice now covers design and build for residential and commercial landscapes: flora, turf, irrigation, low voltage lighting, fire pits, water features, pools, and outdoor kitchens. After installation, KB Fine Gardening maintains the property so the design matures with intention instead of drifting season by season.",
   ],
 };
 
@@ -198,12 +198,12 @@ export const PROCESS = {
     label: "Build",
     image: `${IMG}/water-feature.jpg`,
     body:
-      "After design approval, the build moves through a line-item scope, pre-demolition site meeting, regular quality-control visits, and contractor coordination. Mature trees, existing hardscape, and drainage conditions are protected before the heavy work starts.",
+      "After design approval, the build moves through a clear scope, a site meeting before demolition, regular quality checks, and contractor coordination. Mature trees, existing hardscape, and drainage conditions are protected before the heavy work starts.",
   },
   maintain: {
     label: "Maintain",
     image: `${IMG}/lauries-backyard.jpg`,
     body:
-      "Fine gardening keeps the landscape aligned with the original design. The team handles weekly care, ornamental pruning, garden detail, light renovations, irrigation assessment and repair, low-voltage lighting, and tree monitoring.",
+      "Fine gardening keeps the landscape aligned with the original design. The team handles weekly care, ornamental pruning, garden detail, light renovations, irrigation assessment and repair, low voltage lighting, and tree monitoring.",
   },
 };
