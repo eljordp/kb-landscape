@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/concepts",
+      "destination": "/"
+    },
+    {
+      "source": "/concepts/:path*",
+      "destination": "/"
+    }
+  ]
+}
